@@ -1,0 +1,20 @@
+{
+  "name": "edn_format",
+  "package": "edn_format",
+  "version": "1.0.0",
+  "title": "مكتبة edn_format — مكتبة edn_format للغة APL للغة APL",
+  "description": "مكتبة edn_format للغة APL. كلمات عربية للغة APL تلف حزمة edn_format.",
+  "entry": "edn_format_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "edn_format"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "edn_format"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-edn_format"
+}
